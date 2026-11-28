@@ -11844,6 +11844,19 @@
           "disable_secure_flag",
           "kaorios_toolbox"
         ]
+      },
+      "OS3.0.314.0.WDQCNXM": {
+        "android_version": "16",
+        "build_time": "2026-11-28T18:47:29Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46177504823",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46177504823",
+        "features": [
+          "disable_signature_verification",
+          "cn_notification_fix",
+          "disable_secure_flag",
+          "kaorios_toolbox"
+        ]
       }
     },
     "Ruby": {
@@ -11896,6 +11909,6 @@
       }
     }
   },
-  "last_updated": "2026-11-28T09:38:39Z",
+  "last_updated": "2026-11-28T18:48:06Z",
   "engine_version": "3.0.0"
 }
