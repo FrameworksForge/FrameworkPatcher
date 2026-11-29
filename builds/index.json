@@ -8585,6 +8585,17 @@
           "cn_notification_fix",
           "kaorios_toolbox"
         ]
+      },
+      "V14.0.8.0": {
+        "android_version": "13",
+        "build_time": "2026-11-29T12:03:25Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46260111481",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46260111481",
+        "features": [
+          "disable_signature_verification",
+          "kaorios_toolbox"
+        ]
       }
     },
     "joyeuse": {
@@ -11931,6 +11942,6 @@
       }
     }
   },
-  "last_updated": "2026-11-29T08:15:42Z",
+  "last_updated": "2026-11-29T12:04:02Z",
   "engine_version": "3.0.0"
 }

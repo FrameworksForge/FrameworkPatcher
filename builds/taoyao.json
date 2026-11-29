@@ -20,7 +20,25 @@
       "workflow_run_id": "26829061761",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/26829061761",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-26829061761"
+    },
+    "V14.0.8.0": {
+      "android_version": "13",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "kaorios_toolbox"
+      ],
+      "build_time": "2026-11-29T12:03:25Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "services_patched.jar": "sha256:a219260d0c05dbd5d812d1400d78122b22023fd4efc5ec7ab05311810e81900b",
+        "miui-services_patched.jar": "sha256:d07ef3fd4d3a1cd83c92f423a523f6537b0405efc82b8f6a945f1c4b3d2bd955",
+        "module_zip": "sha256:ed824b79a76e5d4791f390eb1065cc6f596de0da1aa3876495dd5a9976893503"
+      },
+      "workflow_run_id": "46260111481",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46260111481",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46260111481"
     }
   },
-  "last_updated": "2026-06-02T15:16:17Z"
+  "last_updated": "2026-11-29T12:04:02Z"
 }
