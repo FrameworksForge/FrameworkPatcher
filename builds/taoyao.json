@@ -28,17 +28,17 @@
         "disable_signature_verification",
         "kaorios_toolbox"
       ],
-      "build_time": "2026-11-29T12:03:25Z",
+      "build_time": "2026-11-29T12:09:36Z",
       "git_commit": "4809dd6",
       "checksums": {
-        "services_patched.jar": "sha256:a219260d0c05dbd5d812d1400d78122b22023fd4efc5ec7ab05311810e81900b",
-        "miui-services_patched.jar": "sha256:d07ef3fd4d3a1cd83c92f423a523f6537b0405efc82b8f6a945f1c4b3d2bd955",
-        "module_zip": "sha256:ed824b79a76e5d4791f390eb1065cc6f596de0da1aa3876495dd5a9976893503"
+        "services_patched.jar": "sha256:a14050a5295d3b90b7638fe0e357bf9db45f4486a70ab20a4295833621b75a55",
+        "miui-services_patched.jar": "sha256:6a1f66d4b69b5a9f1a7a4e297638397af8a2895aa4dce52ab325621227d69f09",
+        "module_zip": "sha256:b996f43cc96b078d1101131cfe03001e33068fc7ff5ea1db45b72b5cba3a966a"
       },
-      "workflow_run_id": "46260111481",
-      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46260111481",
-      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46260111481"
+      "workflow_run_id": "46260634108",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46260634108",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46260634108"
     }
   },
-  "last_updated": "2026-11-29T12:04:02Z"
+  "last_updated": "2026-11-29T12:10:10Z"
 }
