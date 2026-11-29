@@ -8037,10 +8037,10 @@
       },
       "OS3.0.304.0": {
         "android_version": "16",
-        "build_time": "2026-11-29T08:14:30Z",
+        "build_time": "2026-11-29T08:15:03Z",
         "patch_version": "3.0.0",
-        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46241467360",
-        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46241467360",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46241510351",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46241510351",
         "features": [
           "disable_signature_verification",
           "disable_secure_flag"
@@ -11931,6 +11931,6 @@
       }
     }
   },
-  "last_updated": "2026-11-29T08:15:06Z",
+  "last_updated": "2026-11-29T08:15:42Z",
   "engine_version": "3.0.0"
 }
