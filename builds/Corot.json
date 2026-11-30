@@ -79,7 +79,26 @@
       "workflow_run_id": "42383339924",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/42383339924",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-42383339924"
+    },
+    "3.0.312.0": {
+      "android_version": "16",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "disable_secure_flag"
+      ],
+      "build_time": "2026-11-30T04:34:35Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "framework_patched.jar": "sha256:82beee23dfbba8bea7f59ead810464ff668d004f77209c668884c141589b8fbe",
+        "services_patched.jar": "sha256:ea0db22402e5a9811e5d4d1c86fab74ba071e23137a0b5692daac3423ed0b526",
+        "miui-services_patched.jar": "sha256:b5beff9fc07c740682371b4f34e7e715dee27703fdc033a947feebd55ba45b43",
+        "module_zip": "sha256:d51d6127b9e1990b24965db6e0e4c62f0b2e2dacf8b6fecf0e177f110765aff7"
+      },
+      "workflow_run_id": "46353848229",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46353848229",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46353848229"
     }
   },
-  "last_updated": "2026-11-07T14:52:23Z"
+  "last_updated": "2026-11-30T04:35:14Z"
 }

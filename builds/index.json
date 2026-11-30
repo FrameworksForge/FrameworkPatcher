@@ -8348,6 +8348,17 @@
           "disable_secure_flag",
           "kaorios_toolbox"
         ]
+      },
+      "3.0.312.0": {
+        "android_version": "16",
+        "build_time": "2026-11-30T04:34:35Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-46353848229",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/46353848229",
+        "features": [
+          "disable_signature_verification",
+          "disable_secure_flag"
+        ]
       }
     },
     "spring": {
@@ -11942,6 +11953,6 @@
       }
     }
   },
-  "last_updated": "2026-11-29T12:10:10Z",
+  "last_updated": "2026-11-30T04:35:14Z",
   "engine_version": "3.0.0"
 }
