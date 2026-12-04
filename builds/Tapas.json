@@ -179,7 +179,27 @@
       "workflow_run_id": "38086491855",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/38086491855",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-38086491855"
+    },
+    "OS2.0.205.0.VMTMIXM": {
+      "android_version": "15",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "disable_secure_flag",
+        "kaorios_toolbox"
+      ],
+      "build_time": "2026-12-04T04:02:14Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "framework_patched.jar": "sha256:1a5c15ca0c34679cc02aef837fe17f0c8c22cdea2335ce4172c0fc68bc0ce5a1",
+        "services_patched.jar": "sha256:ee39ae3ebd48bd44d8cd597bd82200df6b5a6a3796d4fa7622182f5dea3a36ca",
+        "miui-services_patched.jar": "sha256:14c355045cf26c1af2eb190ab6a749ae849c63cdbc16e9efa318f5bacc602ca5",
+        "module_zip": "sha256:323c38700fe92688e147a67eaacf5c29a7845c06c9d38adf80f0cc5b90c77290"
+      },
+      "workflow_run_id": "47262985530",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/47262985530",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-47262985530"
     }
   },
-  "last_updated": "2026-10-10T21:13:26Z"
+  "last_updated": "2026-12-04T04:02:55Z"
 }
