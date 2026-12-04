@@ -1002,10 +1002,10 @@
       },
       "OS2.0.205.0.VMTMIXM": {
         "android_version": "15",
-        "build_time": "2026-12-04T04:02:14Z",
+        "build_time": "2026-12-04T04:04:43Z",
         "patch_version": "3.0.0",
-        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-47262985530",
-        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/47262985530",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-47263268327",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/47263268327",
         "features": [
           "disable_signature_verification",
           "disable_secure_flag",
@@ -11965,6 +11965,6 @@
       }
     }
   },
-  "last_updated": "2026-12-04T04:02:55Z",
+  "last_updated": "2026-12-04T04:05:22Z",
   "engine_version": "3.0.0"
 }
