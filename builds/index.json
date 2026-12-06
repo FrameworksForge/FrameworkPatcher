@@ -8979,6 +8979,18 @@
           "disable_secure_flag",
           "kaorios_toolbox"
         ]
+      },
+      "OS2.0.219.0.VMBCNXM": {
+        "android_version": "15",
+        "build_time": "2026-12-06T09:58:16Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-47635564053",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/47635564053",
+        "features": [
+          "disable_signature_verification",
+          "cn_notification_fix",
+          "disable_secure_flag"
+        ]
       }
     },
     "giulia": {
@@ -11977,6 +11989,6 @@
       }
     }
   },
-  "last_updated": "2026-12-04T10:20:29Z",
+  "last_updated": "2026-12-06T09:59:01Z",
   "engine_version": "3.0.0"
 }
