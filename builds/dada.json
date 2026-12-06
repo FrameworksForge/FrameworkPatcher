@@ -180,7 +180,26 @@
       "workflow_run_id": "33108548922",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/33108548922",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-33108548922"
+    },
+    "4.0.1.0.XOCMIXM.D02": {
+      "android_version": "16",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_secure_flag",
+        "kaorios_toolbox"
+      ],
+      "build_time": "2026-12-06T19:13:37Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "framework_patched.jar": "sha256:704cb3fb81e6c3b91561b1411106a5ec79dd05fefda91419983c38fa2c73835a",
+        "services_patched.jar": "sha256:44372130fe3dc0ba0a8621f2c365911a9590c220b4b32d95f02a7fee04bfd15f",
+        "miui-services_patched.jar": "sha256:36194a5aed96f5534c3c4e440fce997904fc02ad1097291fe36c127ccf6a4620",
+        "module_zip": "sha256:6cf809b83df2553f31d01b292965822e24deab8f8bd8637bf05210a7b5fa9b09"
+      },
+      "workflow_run_id": "47689848185",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/47689848185",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-47689848185"
     }
   },
-  "last_updated": "2026-11-08T08:13:38Z"
+  "last_updated": "2026-12-06T19:14:17Z"
 }

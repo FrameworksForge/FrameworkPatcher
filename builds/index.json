@@ -2059,6 +2059,17 @@
         "features": [
           "kaorios_toolbox"
         ]
+      },
+      "4.0.1.0.XOCMIXM.D02": {
+        "android_version": "16",
+        "build_time": "2026-12-06T19:13:37Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-47689848185",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/47689848185",
+        "features": [
+          "disable_secure_flag",
+          "kaorios_toolbox"
+        ]
       }
     },
     "vermeer": {
@@ -11989,6 +12000,6 @@
       }
     }
   },
-  "last_updated": "2026-12-06T09:59:01Z",
+  "last_updated": "2026-12-06T19:14:17Z",
   "engine_version": "3.0.0"
 }
