@@ -10856,6 +10856,18 @@
           "cn_notification_fix",
           "disable_secure_flag"
         ]
+      },
+      "OS2.0.216.0.VOBCNXM": {
+        "android_version": "15",
+        "build_time": "2026-12-09T12:45:35Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-48304265131",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/48304265131",
+        "features": [
+          "disable_signature_verification",
+          "cn_notification_fix",
+          "disable_secure_flag"
+        ]
       }
     },
     "Spes": {
@@ -12000,6 +12012,6 @@
       }
     }
   },
-  "last_updated": "2026-12-09T08:00:16Z",
+  "last_updated": "2026-12-09T12:46:20Z",
   "engine_version": "3.0.0"
 }

@@ -20,7 +20,27 @@
       "workflow_run_id": "30462537872",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/30462537872",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-30462537872"
+    },
+    "OS2.0.216.0.VOBCNXM": {
+      "android_version": "15",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "cn_notification_fix",
+        "disable_secure_flag"
+      ],
+      "build_time": "2026-12-09T12:45:35Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "framework_patched.jar": "sha256:6b7e3ddebdfa3a18fb4bc1ff49a61cc33be5cfedd7af0a1de9aa06a0a6547fa4",
+        "services_patched.jar": "sha256:8e92739a7021c67fdd306f7932091ca7e66ea94d648ab381f537658d2034a2cb",
+        "miui-services_patched.jar": "sha256:668c11f5ddb1c30fd14b4608bdf15c28b528e50e83fb9c9cee0d6335258e7b31",
+        "module_zip": "sha256:fae0655e49dd98cf058e8dc6d20f06ba1ad080dfc3f6d75a9d3fb61e41c0af05"
+      },
+      "workflow_run_id": "48304265131",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/48304265131",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-48304265131"
     }
   },
-  "last_updated": "2026-07-29T14:50:04Z"
+  "last_updated": "2026-12-09T12:46:20Z"
 }
