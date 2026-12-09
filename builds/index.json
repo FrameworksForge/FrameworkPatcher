@@ -7253,13 +7253,13 @@
         ]
       },
       "RODIN3.0.305.0.WOJCNXM.A16.0": {
-        "android_version": "16",
-        "build_time": "2026-09-28T15:53:17Z",
+        "android_version": "15",
+        "build_time": "2026-12-09T07:59:35Z",
         "patch_version": "3.0.0",
-        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-36446882985",
-        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/36446882985",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-48256185813",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/48256185813",
         "features": [
-          "cn_notification_fix"
+          "disable_signature_verification"
         ]
       },
       "OS3.0.303.0.WOJTWXM.C07": {
@@ -12000,6 +12000,6 @@
       }
     }
   },
-  "last_updated": "2026-12-06T19:14:17Z",
+  "last_updated": "2026-12-09T08:00:16Z",
   "engine_version": "3.0.0"
 }

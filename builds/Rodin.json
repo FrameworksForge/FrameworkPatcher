@@ -228,20 +228,22 @@
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-35418369198"
     },
     "RODIN3.0.305.0.WOJCNXM.A16.0": {
-      "android_version": "16",
+      "android_version": "15",
       "patch_version": "3.0.0",
       "features": [
-        "cn_notification_fix"
+        "disable_signature_verification"
       ],
-      "build_time": "2026-09-28T15:53:17Z",
+      "build_time": "2026-12-09T07:59:35Z",
       "git_commit": "4809dd6",
       "checksums": {
-        "miui-services_patched.jar": "sha256:8c158dfd63948a3015fd7b0792369ff83613985c3c28d3abbd90c381ecda3322",
-        "module_zip": "sha256:35f9153d3a196d99ebc4f716159a7be26fbd1c28f4a3dc7ce15bb3dd868cd69b"
+        "framework_patched.jar": "sha256:a26f55e648ce3588e6232cdb78a999c8197f6e11719a40d6b2af73dc072bdf80",
+        "services_patched.jar": "sha256:e2bef2d0e08fb680381853a9e1a28bbf3fa42956e3ef93e34b7c720008439e9c",
+        "miui-services_patched.jar": "sha256:904b16c37a0dc50df0647478c8a1ab591c3aaf2e93718c1e4aa83216640a3c7f",
+        "module_zip": "sha256:074e6268ea9e69c5ba47b0a90514830b542cc5d74838b78f0a2934389157a39f"
       },
-      "workflow_run_id": "36446882985",
-      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/36446882985",
-      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-36446882985"
+      "workflow_run_id": "48256185813",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/48256185813",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-48256185813"
     },
     "OS3.0.303.0.WOJTWXM.C07": {
       "android_version": "16",
@@ -319,5 +321,5 @@
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-45177620157"
     }
   },
-  "last_updated": "2026-11-23T12:50:33Z"
+  "last_updated": "2026-12-09T08:00:16Z"
 }
