@@ -2923,13 +2923,14 @@
       },
       "OS3.0.306.0.WOLCNXM": {
         "android_version": "16",
-        "build_time": "2026-10-30T07:07:06Z",
+        "build_time": "2026-12-15T02:18:08Z",
         "patch_version": "3.0.0",
-        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-41017851678",
-        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/41017851678",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-49445375646",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/49445375646",
         "features": [
           "disable_signature_verification",
-          "disable_secure_flag"
+          "disable_secure_flag",
+          "kaorios_toolbox"
         ]
       },
       "xiaomi.eu_ONYX_OS3.0.306.0.WOLCNXM_16": {
@@ -12012,6 +12013,6 @@
       }
     }
   },
-  "last_updated": "2026-12-09T12:46:20Z",
+  "last_updated": "2026-12-15T02:18:42Z",
   "engine_version": "3.0.0"
 }

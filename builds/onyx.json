@@ -489,19 +489,20 @@
       "patch_version": "3.0.0",
       "features": [
         "disable_signature_verification",
-        "disable_secure_flag"
+        "disable_secure_flag",
+        "kaorios_toolbox"
       ],
-      "build_time": "2026-10-30T07:07:06Z",
+      "build_time": "2026-12-15T02:18:08Z",
       "git_commit": "4809dd6",
       "checksums": {
-        "framework_patched.jar": "sha256:ac91f98ff8c4cf4531e295c93246f861fd78178e878dfc3693ef0230b897604c",
-        "services_patched.jar": "sha256:d8c08cd1bab7e32997072e053603e0c4d58f6fcad5195d724f24860a93d49b8c",
-        "miui-services_patched.jar": "sha256:e2a8ab39223694c3070d3f359e8e179703b4799aac39d2a586d597e852283831",
-        "module_zip": "sha256:8a55f8376c18e768ea3fc94d06dbd13c549fa95f991500ec75778e1845c3bf03"
+        "framework_patched.jar": "sha256:47ec7e870a5aaa525a4c3578d6b0cf1be9715c0664cb00667ede86cdcbddb8d3",
+        "services_patched.jar": "sha256:cf382a3560c3a2f2c0943c73a808bdac631d2809f30152e689a0e5bb2fdb3fb8",
+        "miui-services_patched.jar": "sha256:7e1672a03b6ccc888f03614eeb9cbfae693dd5daaae308c6643600585051fefe",
+        "module_zip": "sha256:618ccfa4732b8124f46aa9ab96b9949531260a2e75333e44701b0043164d057e"
       },
-      "workflow_run_id": "41017851678",
-      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/41017851678",
-      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-41017851678"
+      "workflow_run_id": "49445375646",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/49445375646",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-49445375646"
     },
     "xiaomi.eu_ONYX_OS3.0.306.0.WOLCNXM_16": {
       "android_version": "16",
@@ -578,5 +579,5 @@
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-39038671158"
     }
   },
-  "last_updated": "2026-10-30T07:07:47Z"
+  "last_updated": "2026-12-15T02:18:42Z"
 }
