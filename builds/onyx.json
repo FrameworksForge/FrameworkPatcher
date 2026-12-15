@@ -489,20 +489,19 @@
       "patch_version": "3.0.0",
       "features": [
         "disable_signature_verification",
-        "disable_secure_flag",
-        "kaorios_toolbox"
+        "disable_secure_flag"
       ],
-      "build_time": "2026-12-15T02:18:08Z",
+      "build_time": "2026-12-15T02:44:07Z",
       "git_commit": "4809dd6",
       "checksums": {
-        "framework_patched.jar": "sha256:47ec7e870a5aaa525a4c3578d6b0cf1be9715c0664cb00667ede86cdcbddb8d3",
-        "services_patched.jar": "sha256:cf382a3560c3a2f2c0943c73a808bdac631d2809f30152e689a0e5bb2fdb3fb8",
-        "miui-services_patched.jar": "sha256:7e1672a03b6ccc888f03614eeb9cbfae693dd5daaae308c6643600585051fefe",
-        "module_zip": "sha256:618ccfa4732b8124f46aa9ab96b9949531260a2e75333e44701b0043164d057e"
+        "framework_patched.jar": "sha256:7fc1bf4f3b0132ed0a704950fe031532fdc72d3c4756fff9d0a833a1774af24b",
+        "services_patched.jar": "sha256:f19a1f9bc7283b4cfb58a10e979ff042780520b62c277ee4122280c90c4f9411",
+        "miui-services_patched.jar": "sha256:a740dc53cfa7abda91be544ea9d9e7f77610279c5cca0c0e91c51230272e72ff",
+        "module_zip": "sha256:e6c4913f82a81358e722ae772a728ec4ea37be6448385c62d521174b3acc14f2"
       },
-      "workflow_run_id": "49445375646",
-      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/49445375646",
-      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-49445375646"
+      "workflow_run_id": "49448877684",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/49448877684",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-49448877684"
     },
     "xiaomi.eu_ONYX_OS3.0.306.0.WOLCNXM_16": {
       "android_version": "16",
@@ -579,5 +578,5 @@
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-39038671158"
     }
   },
-  "last_updated": "2026-12-15T02:18:42Z"
+  "last_updated": "2026-12-15T02:44:50Z"
 }
