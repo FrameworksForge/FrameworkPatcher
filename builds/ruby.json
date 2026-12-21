@@ -101,7 +101,23 @@
       "workflow_run_id": "32885583344",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/32885583344",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-32885583344"
+    },
+    "2.0.220.0": {
+      "android_version": "15",
+      "patch_version": "3.0.0",
+      "features": [
+        "cn_notification_fix"
+      ],
+      "build_time": "2026-12-21T12:01:22Z",
+      "git_commit": "4809dd6",
+      "checksums": {
+        "miui-services_patched.jar": "sha256:2e70d13d017108657dc5f566f8930758a4ceb4ee72a57f62d2eb2929fc5286e7",
+        "module_zip": "sha256:678d2192937b2ba85a6b8afba21778a0272cb33c952cb81964b0ac162ec6fc48"
+      },
+      "workflow_run_id": "50795842934",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/50795842934",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-50795842934"
     }
   },
-  "last_updated": "2026-08-25T18:48:39Z"
+  "last_updated": "2026-12-21T12:02:07Z"
 }
