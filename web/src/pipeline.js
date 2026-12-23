@@ -35,8 +35,10 @@ export function patchJar({ jarBytes, jarName, features, engine, patcher, log = (
     // system JAR dex entries are normally stored uncompressed; keep that property
     outFiles[name] = [engine.assemble(patched), { level: 0 }];
   }
-  const names = { 0: "ok", 3: "pattern not found", 4: "class not found" };
+  const names = { 0: "ok", 3: "pattern not found" };
   for (const { path, fn, status } of best.values()) {
+    // status 4 = the class isn't in this JAR at all, which is normal for cross-JAR patch tables
+    if (status === 4) continue;
     const line = `${path}: ${fn} -> ${names[status] ?? status}`;
     log(status === 0 ? `  ${line}` : `  warn: ${line}`);
   }
