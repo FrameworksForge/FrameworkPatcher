@@ -3,3 +3,4 @@ public/pyodide/
 public/testdata-framework.jar
 public/module-template/
 engine/target/
+dist/

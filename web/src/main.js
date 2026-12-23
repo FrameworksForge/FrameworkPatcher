@@ -102,3 +102,41 @@ runBtn.addEventListener("click", run);
 log("loading WASM engine + Pyodide...");
 ready = init();
 ready.then(() => log("ready")).catch((err) => log(`init failed: ${err.message || err}`));
+
+// ---------------------------------------------------------------- PWA install
+const installBtn = document.getElementById("install");
+const isStandalone = () =>
+  window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+let deferredPrompt = null;
+
+window.addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  deferredPrompt = event;
+  if (!isStandalone()) installBtn.hidden = false;
+});
+
+installBtn.addEventListener("click", async () => {
+  if (!deferredPrompt) {
+    log(
+      "To install: use your browser menu -> 'Install app' (Chrome/Edge), or Share -> 'Add to Home Screen' (Safari).",
+    );
+    return;
+  }
+  deferredPrompt.prompt();
+  const { outcome } = await deferredPrompt.userChoice;
+  log(`install prompt: ${outcome}`);
+  deferredPrompt = null;
+  installBtn.hidden = true;
+});
+
+window.addEventListener("appinstalled", () => {
+  installBtn.hidden = true;
+  log("app installed - it now works offline from your home screen");
+});
+
+if (isStandalone()) installBtn.hidden = true;
+else installBtn.hidden = false;
+
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  navigator.serviceWorker.register("/sw.js").catch((err) => console.warn("service worker:", err));
+}
