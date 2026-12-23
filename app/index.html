@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#14161a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/FrameworkPatcher/app/icon-192.png" />
+    <link rel="manifest" href="/FrameworkPatcher/app/manifest.webmanifest" />
+    <title>FrameworkPatcher - local mode</title>
+    <style>
+      :root { color-scheme: dark; }
+      body { font: 14px/1.5 system-ui, sans-serif; background: #14161a; color: #e6e6e6; max-width: 860px; margin: 2rem auto; padding: 0 1rem; }
+      h1 { font-size: 1.4rem; }
+      .warn { background: #3a2a12; border: 1px solid #8a6d2f; padding: .6rem .8rem; border-radius: 6px; }
+      fieldset { border: 1px solid #333; border-radius: 8px; margin: 1rem 0; }
+      label { display: block; margin: .3rem 0; }
+      input[type="text"], input[type="file"] { background: #1d2026; color: inherit; border: 1px solid #333; border-radius: 4px; padding: .35rem; width: 100%; box-sizing: border-box; }
+      button { background: #2c6bed; color: #fff; border: 0; border-radius: 6px; padding: .55rem 1.1rem; font-weight: 600; cursor: pointer; }
+      button:disabled { opacity: .5; cursor: default; }
+      #log { background: #0d0f12; border: 1px solid #262a31; border-radius: 6px; padding: .7rem; height: 260px; overflow: auto; font: 12px/1.4 ui-monospace, monospace; white-space: pre-wrap; }
+      #download { display: none; margin-top: .8rem; }
+      .row { display: flex; gap: .6rem; align-items: center; }
+      .row > * { flex: 1; }
+    </style>
+    <script type="module" crossorigin src="/FrameworkPatcher/app/assets/index-DooA7hbD.js"></script>
+  </head>
+  <body>
+    <h1>FrameworkPatcher <small>local mode (beta)</small></h1>
+    <button id="install" hidden>Install app</button>
+    <p class="warn">Runs entirely on your device - files are never uploaded. Beta: hiddenapi flags are not preserved by the WASM dex engine yet, so treat output as test builds only.</p>
+
+    <fieldset>
+      <legend>Input JARs (from /system/framework)</legend>
+      <label>framework.jar <input type="file" id="file-framework" accept=".jar" /> or URL: <input type="text" id="url-framework" placeholder="https://.../framework.jar" /></label>
+      <label>services.jar <input type="file" id="file-services" accept=".jar" /> or URL: <input type="text" id="url-services" placeholder="https://.../services.jar" /></label>
+      <label>miui-services.jar <input type="file" id="file-miui-services" accept=".jar" /> or URL: <input type="text" id="url-miui-services" placeholder="https://.../miui-services.jar" /></label>
+      <label>miui-framework.jar <input type="file" id="file-miui-framework" accept=".jar" /> or URL: <input type="text" id="url-miui-framework" placeholder="https://.../miui-framework.jar" /></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Features</legend>
+      <label><input type="checkbox" id="feat-signature" checked /> disable signature verification (framework.jar)</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Module info</legend>
+      <label>Device name <input type="text" id="meta-device" placeholder="e.g. Redmi Note 11T Pro" /></label>
+      <label>Version <input type="text" id="meta-version" value="local-dev" /></label>
+    </fieldset>
+
+    <button id="run">Patch &amp; build module</button>
+    <a id="download" download>Download module ZIP</a>
+    <div id="log"></div>
+
+  </body>
+</html>
