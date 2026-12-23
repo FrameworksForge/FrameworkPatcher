@@ -1,5 +1,5 @@
 node_modules/
 public/pyodide/
-public/testdata-framework.jar
-public/module-template/
+testdata/framework.jar
 engine/target/
+dist/
