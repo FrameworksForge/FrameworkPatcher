@@ -64,6 +64,16 @@ jobs:
           sudo apt-get install -y p7zip-full wget zip python3 python3-pip
           pip3 install gdown
 
+      - name: Cache tools and pip
+        uses: actions/cache@v4
+        with:
+          path: |
+            tools/apktool.jar
+            ~/.cache/pip
+          key: tools-${{ runner.os }}-${{ hashFiles('tools/versions.lock') }}
+          restore-keys: |
+            tools-${{ runner.os }}-
+
       - name: Prepare tools directory
         run: |
           mkdir -p tools
