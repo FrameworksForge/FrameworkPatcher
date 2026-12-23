@@ -56,6 +56,9 @@ export async function loadEngine(wasmBytes) {
   }
 
   return {
+    classes(dexBytes) {
+      return readFrames(call("dex_classes", dexBytes));
+    },
     disassemble(dexBytes) {
       return readFrames(call("dex_disassemble", dexBytes));
     },
