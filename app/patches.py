@@ -175,6 +175,11 @@ def class_path(smali):
     return m.group(1) + ".smali" if m else None
 
 
+def targets():
+    """Class paths touched by the enabled patch table (used to skip untouched dex files)."""
+    return sorted({path for patches in FEATURES.values() for path, _, _ in patches})
+
+
 def apply(sources, features):
     """Patch one dex worth of smali sources.
 
