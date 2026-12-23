@@ -10,7 +10,7 @@ import { patchJar, buildModule, listDexEntries } from "../src/pipeline.js";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const outDir = process.env.E2E_OUT || "/tmp/opencode/wasmtest";
-const jarPath = process.env.E2E_JAR || join(root, "public/testdata-framework.jar");
+const jarPath = process.env.E2E_JAR || join(root, "testdata/framework.jar");
 
 async function walk(dir) {
   const out = [];

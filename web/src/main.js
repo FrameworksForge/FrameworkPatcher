@@ -3,6 +3,7 @@ import { loadEngine } from "./engine.js";
 import { loadPatcher } from "./patcher.js";
 import { patchJar, buildModule } from "./pipeline.js";
 
+const BASE = import.meta.env.BASE_URL;
 const logEl = document.getElementById("log");
 const runBtn = document.getElementById("run");
 const downloadEl = document.getElementById("download");
@@ -27,15 +28,15 @@ let ready;
 
 async function init() {
   const [wasm, patchesPy] = await Promise.all([
-    fetch("/fp_engine.wasm").then((r) => r.arrayBuffer()),
-    fetch("/patches.py").then((r) => r.text()),
+    fetch(`${BASE}fp_engine.wasm`).then((r) => r.arrayBuffer()),
+    fetch(`${BASE}patches.py`).then((r) => r.text()),
   ]);
   const engine = await loadEngine(wasm);
-  const patcher = await loadPatcher(loadPyodide, patchesPy, "/pyodide/");
+  const patcher = await loadPatcher(loadPyodide, patchesPy, `${BASE}pyodide/`);
   const templateFiles = {};
   await Promise.all(
     TEMPLATE_FILES.map(async (p) => {
-      const res = await fetch(`/module-template/${p}`);
+      const res = await fetch(`${BASE}module-template/${p}`);
       if (!res.ok) throw new Error(`template missing: ${p}`);
       templateFiles[p] = new Uint8Array(await res.arrayBuffer());
     }),
@@ -138,5 +139,5 @@ if (isStandalone()) installBtn.hidden = true;
 else installBtn.hidden = false;
 
 if ("serviceWorker" in navigator && import.meta.env.PROD) {
-  navigator.serviceWorker.register("/sw.js").catch((err) => console.warn("service worker:", err));
+  navigator.serviceWorker.register(`${BASE}sw.js`).catch((err) => console.warn("service worker:", err));
 }
