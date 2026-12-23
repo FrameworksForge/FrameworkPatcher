@@ -1,11 +1,9 @@
-import { loadPyodide } from "pyodide";
-import { loadEngine } from "./engine.js";
-import { loadPatcher } from "./patcher.js";
-import { patchJar, buildModule } from "./pipeline.js";
+import { buildModule } from "./pipeline.js";
 
 const BASE = import.meta.env.BASE_URL;
 const logEl = document.getElementById("log");
 const runBtn = document.getElementById("run");
+const cancelBtn = document.getElementById("cancel");
 const downloadEl = document.getElementById("download");
 const log = (msg) => {
   logEl.textContent += `${msg}\n`;
@@ -24,26 +22,59 @@ const TEMPLATE_FILES = [
   "uninstall.sh",
 ];
 
-let ready;
+// ---------------------------------------------------------------- worker glue
+// All heavy work (WASM assembly + Pyodide) runs in a worker so the UI never freezes.
+let worker;
+let readyResolve;
+let readyReject;
+let jobResolve = null;
 
-async function init() {
-  const [wasm, patchesPy] = await Promise.all([
-    fetch(`${BASE}fp_engine.wasm`).then((r) => r.arrayBuffer()),
-    fetch(`${BASE}patches.py`).then((r) => r.text()),
-  ]);
-  const engine = await loadEngine(wasm);
-  const patcher = await loadPatcher(loadPyodide, patchesPy, `${BASE}pyodide/`);
-  const templateFiles = {};
-  await Promise.all(
-    TEMPLATE_FILES.map(async (p) => {
-      const res = await fetch(`${BASE}module-template/${p}`);
-      if (!res.ok) throw new Error(`template missing: ${p}`);
-      templateFiles[p] = new Uint8Array(await res.arrayBuffer());
-    }),
-  );
-  return { engine, patcher, templateFiles };
+function spawnWorker() {
+  worker = new Worker(new URL("./worker.js", import.meta.url), { type: "module" });
+  const ready = new Promise((resolve, reject) => {
+    readyResolve = resolve;
+    readyReject = reject;
+  });
+  worker.onmessage = ({ data: m }) => {
+    if (m.type === "ready") return readyResolve();
+    if (m.type === "init-error") return readyReject(new Error(m.message));
+    if (m.type === "log") return log(m.text);
+    if (m.type === "result") {
+      const done = jobResolve;
+      jobResolve = null;
+      return done?.({ ok: true, name: m.name, bytes: new Uint8Array(m.bytes) });
+    }
+    if (m.type === "error") {
+      const done = jobResolve;
+      jobResolve = null;
+      return done?.({ ok: false, error: new Error(m.message) });
+    }
+  };
+  worker.onerror = (e) => log(`worker error: ${e.message || e}`);
+  worker.postMessage({ type: "init", base: BASE });
+  return ready;
 }
 
+function patchInWorker(jarName, bytes, features) {
+  return new Promise((resolve) => {
+    jobResolve = resolve;
+    worker.postMessage({ type: "patch", jarName, bytes, features }, [bytes.buffer]);
+  });
+}
+
+function cancel() {
+  if (!jobResolve) return;
+  worker.terminate();
+  const done = jobResolve;
+  jobResolve = null;
+  done({ ok: false, error: new Error("cancelled") });
+  log("cancelled - restarting engine");
+  spawnWorker()
+    .then(() => log("ready"))
+    .catch((err) => log(`init failed: ${err.message}`));
+}
+
+// ---------------------------------------------------------------- app logic
 async function readJar(name) {
   const key = name.replace(/\.jar$/, "").replace(/_/g, "-");
   const file = document.getElementById(`file-${key}`)?.files?.[0];
@@ -57,28 +88,40 @@ async function readJar(name) {
   return null;
 }
 
+async function loadTemplate() {
+  const files = {};
+  await Promise.all(
+    TEMPLATE_FILES.map(async (p) => {
+      const res = await fetch(`${BASE}module-template/${p}`);
+      if (!res.ok) throw new Error(`template missing: ${p}`);
+      files[p] = new Uint8Array(await res.arrayBuffer());
+    }),
+  );
+  return files;
+}
+
 async function run() {
   runBtn.disabled = true;
-  logEl.textContent = "";
+  cancelBtn.hidden = false;
   downloadEl.style.display = "none";
   try {
-    const { engine, patcher, templateFiles } = await ready;
+    await ready;
     const features = [];
     if (document.getElementById("feat-signature").checked) features.push("disable_signature_verification");
 
+    const templateFiles = await loadTemplate();
     const patchedJars = {};
-    let any = false;
     for (const name of JARS) {
       const jar = await readJar(name);
       if (!jar) continue;
-      any = true;
       log(`--- ${name} (${(jar.bytes.length / 1048576).toFixed(1)} MB) ---`);
       const started = performance.now();
-      patchedJars[name] = patchJar({ jarBytes: jar.bytes, jarName: name, features, engine, patcher, log });
+      const res = await patchInWorker(name, jar.bytes, features);
+      if (!res.ok) throw res.error;
+      patchedJars[name] = res.bytes;
       log(`${name}: done in ${((performance.now() - started) / 1000).toFixed(1)}s`);
     }
-    if (!any) throw new Error("select at least one JAR");
-    if (!patchedJars["framework.jar"]) log("warn: framework.jar not provided - signature patches will be skipped");
+    if (!Object.keys(patchedJars).length) throw new Error("select at least one JAR");
 
     log("packaging module ZIP");
     const device = document.getElementById("meta-device").value.trim();
@@ -96,12 +139,15 @@ async function run() {
     console.error(err);
   } finally {
     runBtn.disabled = false;
+    cancelBtn.hidden = true;
   }
 }
 
 runBtn.addEventListener("click", run);
+cancelBtn.addEventListener("click", cancel);
+
 log("loading WASM engine + Pyodide...");
-ready = init();
+const ready = spawnWorker();
 ready.then(() => log("ready")).catch((err) => log(`init failed: ${err.message || err}`));
 
 // ---------------------------------------------------------------- PWA install
