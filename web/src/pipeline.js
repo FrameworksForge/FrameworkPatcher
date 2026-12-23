@@ -21,11 +21,30 @@ export function patchJar({ jarBytes, jarName, features, engine, patcher, log = (
   // A class lives in exactly one dex, so merge results across all of them
   // and only report a target as missing if no dex had it.
   const best = new Map();
+  const targetPaths = patcher.targets();
+  const targetDescriptors = new Set(targetPaths.map((p) => `L${p.replace(/\.smali$/, "")};`));
   for (const name of dexes) {
+    // Cheap check first: if this dex contains none of the classes we patch,
+    // keep the original bytes. That avoids disassembling/assembling a whole
+    // dex (hundreds of MB of WASM heap) for nothing.
+    const present = new Set(engine.classes(files[name]).filter((d) => targetDescriptors.has(d)));
+    if (present.size === 0) {
+      log(`${jarName}/${name}: no patch targets, keeping as-is`);
+      continue;
+    }
     log(`${jarName}/${name}: disassembling`);
     const sources = engine.disassemble(files[name]);
-    log(`${jarName}/${name}: ${sources.length} classes, applying patches`);
-    const { sources: patched, results } = patcher.apply(sources, features);
+    // only send the target classes through Python, not thousands of others
+    const selected = [];
+    sources.forEach((src, i) => {
+      const m = src.match(/^\.class[^\n]* (L[^;\n]+;)/m);
+      if (m && present.has(m[1])) selected.push({ i, src });
+    });
+    log(`${jarName}/${name}: ${sources.length} classes, patching ${selected.length}`);
+    const { sources: patched, results } = patcher.apply(selected.map((x) => x.src), features);
+    patched.forEach((src, k) => {
+      sources[selected[k].i] = src;
+    });
     for (const [path, fn, status] of results) {
       const key = `${path}|${fn}`;
       const cur = best.get(key);
@@ -33,7 +52,7 @@ export function patchJar({ jarBytes, jarName, features, engine, patcher, log = (
     }
     log(`${jarName}/${name}: assembling`);
     // system JAR dex entries are normally stored uncompressed; keep that property
-    outFiles[name] = [engine.assemble(patched), { level: 0 }];
+    outFiles[name] = [engine.assemble(sources), { level: 0 }];
   }
   const names = { 0: "ok", 3: "pattern not found" };
   for (const { path, fn, status } of best.values()) {

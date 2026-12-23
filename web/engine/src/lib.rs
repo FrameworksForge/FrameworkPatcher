@@ -72,6 +72,16 @@ pub extern "C" fn dex_disassemble(ptr: *mut u8, len: usize) -> *mut u8 {
     }
 }
 
+/// Framed list of class descriptors in a dex (cheap: no method bodies parsed).
+#[no_mangle]
+pub extern "C" fn dex_classes(ptr: *mut u8, len: usize) -> *mut u8 {
+    let input = unsafe { std::slice::from_raw_parts(ptr, len) };
+    match pulse_dex::DexFile::index(input) {
+        Ok(descriptors) => leak_with_len(write_frames(&descriptors)),
+        Err(_) => std::ptr::null_mut(),
+    }
+}
+
 /// Assemble a framed list of smali sources into one dex buffer. Null on failure.
 #[no_mangle]
 pub extern "C" fn dex_assemble(ptr: *mut u8, len: usize) -> *mut u8 {

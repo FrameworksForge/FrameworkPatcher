@@ -4,6 +4,9 @@ export async function loadPatcher(loadPyodide, patchesPy, indexURL) {
   const py = await loadPyodide(indexURL ? { indexURL } : undefined);
   py.runPython(patchesPy);
   return {
+    targets() {
+      return JSON.parse(py.runPython("import json as _json; _json.dumps(targets())"));
+    },
     apply(sources, features) {
       py.globals.set("_sources", sources);
       py.globals.set("_features", features);
