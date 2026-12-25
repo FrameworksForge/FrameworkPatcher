@@ -7545,6 +7545,16 @@
           "disable_signature_verification",
           "disable_secure_flag"
         ]
+      },
+      "OS3.0.305.0.WBOMIXM": {
+        "android_version": "16",
+        "build_time": "2026-12-25T01:31:25Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-51702016977",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/51702016977",
+        "features": [
+          "disable_signature_verification"
+        ]
       }
     },
     "sheng": {
@@ -12022,6 +12032,6 @@
       }
     }
   },
-  "last_updated": "2026-12-21T12:02:07Z",
+  "last_updated": "2026-12-25T01:32:18Z",
   "engine_version": "3.0.0"
 }
