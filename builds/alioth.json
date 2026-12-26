@@ -20,7 +20,25 @@
       "workflow_run_id": "30509362536",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/30509362536",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-30509362536"
+    },
+    "OS1.0.5.0.TKHIDXM": {
+      "android_version": "13",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification"
+      ],
+      "build_time": "2026-12-26T23:19:21Z",
+      "git_commit": "034d7ea",
+      "checksums": {
+        "framework_patched.jar": "sha256:194b01f317fb5ded515692c42be82865f7bbd4c2982493bec319a2612c4dd2ea",
+        "services_patched.jar": "sha256:976bac89debf611eb68b7cd77f8593b4910e7fd8c415b501bbd24c56f02ce96b",
+        "miui-services_patched.jar": "sha256:305d33a3bd4d226f75b0f0840f7563ccdb40e1fe1477f79738afcc7771c657ca",
+        "module_zip": "sha256:9b05666965edd22b317565bd7b719fc4ce5f8b8883b441e2a2e22826315b17ed"
+      },
+      "workflow_run_id": "52023742112",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/52023742112",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-52023742112"
     }
   },
-  "last_updated": "2026-07-30T02:49:33Z"
+  "last_updated": "2026-12-26T23:20:13Z"
 }

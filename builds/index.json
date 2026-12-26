@@ -10950,6 +10950,16 @@
           "disable_secure_flag",
           "kaorios_toolbox"
         ]
+      },
+      "OS1.0.5.0.TKHIDXM": {
+        "android_version": "13",
+        "build_time": "2026-12-26T23:19:21Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-52023742112",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/52023742112",
+        "features": [
+          "disable_signature_verification"
+        ]
       }
     },
     "Alioth": {
@@ -12066,6 +12076,6 @@
       }
     }
   },
-  "last_updated": "2026-12-26T21:23:56Z",
+  "last_updated": "2026-12-26T23:20:13Z",
   "engine_version": "3.0.0"
 }
