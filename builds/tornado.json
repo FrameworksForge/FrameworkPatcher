@@ -43,7 +43,26 @@
       "workflow_run_id": "30193216650",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/30193216650",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-30193216650"
+    },
+    "OS3.0.302.0.WPOCNXM": {
+      "android_version": "16",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "cn_notification_fix"
+      ],
+      "build_time": "2026-12-26T14:38:55Z",
+      "git_commit": "034d7ea",
+      "checksums": {
+        "framework_patched.jar": "sha256:c0b3f10e3308cff68f8e1dc70b9502dcba7650c878a5987958c8740ca4a51e6f",
+        "services_patched.jar": "sha256:7b139b3cf48184974d76aea07c2a274271e753faeec743a3e053adebc047f1a3",
+        "miui-services_patched.jar": "sha256:bc9ebeec37b18e755fe1db2214922fc6022d036168b74d1af894553e63c5e710",
+        "module_zip": "sha256:fb4dc89d5843095c5c898683225ed145b0fab4fa3f9991abc3b252438d657f3d"
+      },
+      "workflow_run_id": "51962212408",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/51962212408",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-51962212408"
     }
   },
-  "last_updated": "2026-07-26T07:43:27Z"
+  "last_updated": "2026-12-26T14:39:38Z"
 }
