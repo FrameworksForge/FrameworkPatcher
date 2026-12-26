@@ -98,7 +98,27 @@
       "workflow_run_id": "33469241846",
       "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/33469241846",
       "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-33469241846"
+    },
+    "OS3.0.309.0.WOQCNXM": {
+      "android_version": "16",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification",
+        "cn_notification_fix",
+        "disable_secure_flag"
+      ],
+      "build_time": "2026-12-26T10:21:07Z",
+      "git_commit": "034d7ea",
+      "checksums": {
+        "framework_patched.jar": "sha256:810f9e202e434e157076619c47642c878317d87b0ce7993ad261b55a811fccaa",
+        "services_patched.jar": "sha256:40eb38b81ae69af86c302278978a4678a4ef6c6ad3e1353022c5d6710c921cc7",
+        "miui-services_patched.jar": "sha256:567f25bd660ca2d7906783b01734728e409214480356aa8e7178464846cb6f76",
+        "module_zip": "sha256:2aa61188c80237f24ee1384aa84031e9bb6f1190f6c2c948d8405b2527258b77"
+      },
+      "workflow_run_id": "51933642704",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/51933642704",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-51933642704"
     }
   },
-  "last_updated": "2026-09-01T04:19:53Z"
+  "last_updated": "2026-12-26T10:21:50Z"
 }
