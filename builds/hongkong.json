@@ -26,18 +26,18 @@
         "disable_signature_verification",
         "disable_secure_flag"
       ],
-      "build_time": "2026-12-26T20:35:30Z",
+      "build_time": "2026-12-26T21:23:08Z",
       "git_commit": "034d7ea",
       "checksums": {
-        "framework_patched.jar": "sha256:246a2c416e777bf3af64468aa7654e76a53b7c70f79100e560d6ece061734ed4",
-        "services_patched.jar": "sha256:a67a5f4df42cb657f84da26dcc3af7cd618a6ec954ee82a609edd53d8f97a55f",
-        "miui-services_patched.jar": "sha256:5b398f1abd464b7385b0093b0b84ad3b7ce5d681e915cb9c7b674b9b186280cc",
-        "module_zip": "sha256:9e47deb10d9f22f8d81082ccecbd9dc50621035b83c23cf22b43ed6b894203fd"
+        "framework_patched.jar": "sha256:df1a608f2ebda0fd5436ff4111d18a18b3d9f6d773a6788709932af855f44c67",
+        "services_patched.jar": "sha256:33cf3a0d1584b6bbbe780492b06eaa88ae54575862a2aab8618b7c2edf3d68d8",
+        "miui-services_patched.jar": "sha256:3742870fd216c2bc868f131e6fa9a191bcb864eb986356674df5f114347d1662",
+        "module_zip": "sha256:be933cc8e54f056c8a3a7885433335032220b0c96cad0a786e0492321360bb69"
       },
-      "workflow_run_id": "52004660447",
-      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/52004660447",
-      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-52004660447"
+      "workflow_run_id": "52010128989",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/52010128989",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-52010128989"
     }
   },
-  "last_updated": "2026-12-26T20:36:22Z"
+  "last_updated": "2026-12-26T21:23:56Z"
 }
