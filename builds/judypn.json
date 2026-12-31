@@ -1,0 +1,24 @@
+{
+  "device": "judypn",
+  "builds": {
+    "22.2-20261224-NIGHTLY-judypn": {
+      "android_version": "15",
+      "patch_version": "3.0.0",
+      "features": [
+        "disable_signature_verification"
+      ],
+      "build_time": "2026-12-31T14:55:15Z",
+      "git_commit": "034d7ea",
+      "checksums": {
+        "framework_patched.jar": "sha256:096689f5ae0d0fb695e4fedb644104eb52b14c206d145ab710085997451ecb56",
+        "services_patched.jar": "sha256:9786988eb00957e0bced86074c86e1669472f4e161c1be3975122fe5f5f4d959",
+        "miui-services_patched.jar": "sha256:a371faae02c09614c95acb6a020a6794555c7bc112958fe80dcd4eddf4977e64",
+        "module_zip": "sha256:4ef26cbc6ebec9e9bc18ded51842194f58bdfd157d5c35e7952e6e4689e4e790"
+      },
+      "workflow_run_id": "52985176798",
+      "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/52985176798",
+      "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-52985176798"
+    }
+  },
+  "last_updated": "2026-12-31T14:56:11Z"
+}

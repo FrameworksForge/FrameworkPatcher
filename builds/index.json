@@ -12074,8 +12074,20 @@
           "disable_secure_flag"
         ]
       }
+    },
+    "judypn": {
+      "22.2-20261224-NIGHTLY-judypn": {
+        "android_version": "15",
+        "build_time": "2026-12-31T14:55:15Z",
+        "patch_version": "3.0.0",
+        "release_url": "https://github.com/FrameworksForge/FrameworkPatcher/releases/tag/build-tmp-52985176798",
+        "workflow_url": "https://github.com/FrameworksForge/FrameworkPatcher/actions/runs/52985176798",
+        "features": [
+          "disable_signature_verification"
+        ]
+      }
     }
   },
-  "last_updated": "2026-12-26T23:20:13Z",
+  "last_updated": "2026-12-31T14:56:11Z",
   "engine_version": "3.0.0"
 }
